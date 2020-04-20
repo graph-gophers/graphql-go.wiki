@@ -1,1 +1,3 @@
-Welcome to the graphql-go wiki!
+# graphql-go
+
+[Examples](#examples)
