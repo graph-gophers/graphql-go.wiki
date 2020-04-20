@@ -6,3 +6,4 @@ Examples can be found in the [example](https://github.com/graph-gophers/graphql-
 * [starwars](https://github.com/graph-gophers/graphql-go/tree/master/example/starwars) - This example is popular among GraphQL libraries and demonstrates a more advanced example using in-memory data store.
 
 # Community examples
+* TBD
