@@ -13,3 +13,5 @@ Examples can be found in the [example](https://github.com/graph-gophers/graphql-
 [OscarYuen/go-graphql-starter](https://github.com/OscarYuen/go-graphql-starter) - A starter application integrated with dataloader, psql and basic authentication.	
 
 [zaydek/graphql-go-walkthrough](https://github.com/ZAYDEK/graphql-go-walkthrough) - A beginner friendly walkthrough for prospective developers.
+
+[hsukvn/go-gin-graphql-template](https://github.com/hsukvn/go-gin-graphql-template) - a simple template of graphql-go integrated with gin http framework
