@@ -6,4 +6,10 @@ Examples can be found in the [example](https://github.com/graph-gophers/graphql-
 * [starwars](https://github.com/graph-gophers/graphql-go/tree/master/example/starwars) - This example is popular among GraphQL libraries and demonstrates a more advanced example using in-memory data store.
 
 # Community examples
-* TBD
+[tonyghita/graphql-go-example](https://github.com/tonyghita/graphql-go-example) - A more "productionized" version of the Star Wars API example given in this repository.	
+
+[deltaskelta/graphql-go-pets-example](https://github.com/deltaskelta/graphql-go-pets-example) - graphql-go resolving against a sqlite database.	
+
+[OscarYuen/go-graphql-starter](https://github.com/OscarYuen/go-graphql-starter) - A starter application integrated with dataloader, psql and basic authentication.	
+
+[zaydek/graphql-go-walkthrough](https://github.com/ZAYDEK/graphql-go-walkthrough) - A beginner friendly walkthrough for prospective developers.
